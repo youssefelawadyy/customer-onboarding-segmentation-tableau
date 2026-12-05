@@ -1,0 +1,11 @@
+/dashboard/
+/data/
+/.private/
+*.xlsx
+*.csv
+*.twbx
+*.twbr
+*.hyper
+*.pbix
+*.pbiviz
+~$*
